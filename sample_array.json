@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Alice", "role": "admin", "score": 95},
+  {"id": 2, "name": "Bob", "role": "user", "score": 82},
+  {"id": 3, "name": "Charlie", "role": "user", "score": 78},
+  {"id": 4, "name": "Diana", "role": "admin", "score": 91},
+  {"id": 5, "name": "Eve", "role": "moderator", "score": 88}
+]

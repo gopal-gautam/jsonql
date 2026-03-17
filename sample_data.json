@@ -1,0 +1,19 @@
+{
+  "users": [
+    {"id": 1, "name": "John", "age": 25, "department": "Engineering", "address": {"city": "Sydney", "country": "Australia"}, "skills": ["Python", "SQL"]},
+    {"id": 2, "name": "Anna", "age": 32, "department": "Engineering", "address": {"city": "Melbourne", "country": "Australia"}, "skills": ["Java", "Kotlin", "SQL"]},
+    {"id": 3, "name": "Mike", "age": 45, "department": "Marketing", "address": {"city": "London", "country": "UK"}, "skills": ["Excel", "PowerPoint"]},
+    {"id": 4, "name": "Sara", "age": 28, "department": "Marketing", "address": {"city": "New York", "country": "USA"}, "skills": ["Python", "R", "SQL"]},
+    {"id": 5, "name": "Alex", "age": 35, "department": "Engineering", "address": {"city": "Berlin", "country": "Germany"}, "skills": ["Go", "Rust"]},
+    {"id": 6, "name": "Emily", "age": 22, "department": "Sales", "address": {"city": "Paris", "country": "France"}},
+    {"id": 7, "name": "David", "age": 50, "department": "Sales", "address": {"city": "Tokyo", "country": "Japan"}, "skills": ["Excel"]}
+  ],
+  "orders": [
+    {"id": 101, "user_id": 1, "total": 250.00, "status": "completed", "items": [{"product": "Mouse", "qty": 2}, {"product": "Keyboard", "qty": 1}]},
+    {"id": 102, "user_id": 2, "total": 120.50, "status": "pending", "items": [{"product": "Monitor", "qty": 1}]},
+    {"id": 103, "user_id": 1, "total": 89.99, "status": "completed", "items": [{"product": "USB Cable", "qty": 5}]},
+    {"id": 104, "user_id": 4, "total": 450.00, "status": "shipped", "items": [{"product": "Laptop Stand", "qty": 1}, {"product": "Webcam", "qty": 1}]},
+    {"id": 105, "user_id": 3, "total": 35.00, "status": "completed", "items": [{"product": "Mousepad", "qty": 1}]},
+    {"id": 106, "user_id": 5, "total": 799.99, "status": "pending", "items": [{"product": "Mechanical Keyboard", "qty": 1}]}
+  ]
+}
